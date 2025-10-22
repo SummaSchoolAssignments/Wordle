@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\School\\ASP\\Wordle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\views\\words\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\views\\words\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\controllers\\wordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\controllers\\wordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\migrations\\20250923115703_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\migrations\\20250923115703_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\views\\words\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\views\\words\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\models\\wordlewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\models\\wordlewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\data\\wordlecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\data\\wordlecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\models\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\models\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\views\\words\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\views\\words\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\views\\words\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\views\\words\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\views\\words\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\views\\words\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|c:\\school\\asp\\wordle\\wordle\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6494EE8-BCAA-4844-B203-DC55D92B947D}|Wordle\\Wordle.csproj|solutionrelative:wordle\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250923115703_InitialCreate.cs",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Migrations\\20250923115703_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Wordle\\Migrations\\20250923115703_InitialCreate.cs",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Migrations\\20250923115703_InitialCreate.cs",
+              "RelativeToolTip": "Wordle\\Migrations\\20250923115703_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T11:57:04.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Details.cshtml",
+              "RelativeDocumentMoniker": "Wordle\\Views\\Words\\Details.cshtml",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Details.cshtml",
+              "RelativeToolTip": "Wordle\\Views\\Words\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:15:44.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WordleWords.cs",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Models\\WordleWords.cs",
+              "RelativeDocumentMoniker": "Wordle\\Models\\WordleWords.cs",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Models\\WordleWords.cs",
+              "RelativeToolTip": "Wordle\\Models\\WordleWords.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:01:15.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WordsController.cs",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Controllers\\WordsController.cs",
+              "RelativeDocumentMoniker": "Wordle\\Controllers\\WordsController.cs",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Controllers\\WordsController.cs",
+              "RelativeToolTip": "Wordle\\Controllers\\WordsController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAADgvwYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:15:29.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Index.cshtml",
+              "RelativeDocumentMoniker": "Wordle\\Views\\Words\\Index.cshtml",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Index.cshtml",
+              "RelativeToolTip": "Wordle\\Views\\Words\\Index.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:15:37.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Program.cs",
+              "RelativeDocumentMoniker": "Wordle\\Program.cs",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Program.cs",
+              "RelativeToolTip": "Wordle\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAACkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:16:08.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WordleContext.cs",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Data\\WordleContext.cs",
+              "RelativeDocumentMoniker": "Wordle\\Data\\WordleContext.cs",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Data\\WordleContext.cs",
+              "RelativeToolTip": "Wordle\\Data\\WordleContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:15:17.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Word.cs",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Models\\Word.cs",
+              "RelativeDocumentMoniker": "Wordle\\Models\\Word.cs",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Models\\Word.cs",
+              "RelativeToolTip": "Wordle\\Models\\Word.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:15:12.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\appsettings.json",
+              "RelativeDocumentMoniker": "Wordle\\appsettings.json",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\appsettings.json",
+              "RelativeToolTip": "Wordle\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T07:16:22.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Create.cshtml",
+              "RelativeDocumentMoniker": "Wordle\\Views\\Words\\Create.cshtml",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Create.cshtml",
+              "RelativeToolTip": "Wordle\\Views\\Words\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:15:50.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Wordle\\Views\\Words\\Edit.cshtml",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Edit.cshtml",
+              "RelativeToolTip": "Wordle\\Views\\Words\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:15:55.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Wordle\\Views\\Words\\Delete.cshtml",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Words\\Delete.cshtml",
+              "RelativeToolTip": "Wordle\\Views\\Words\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:16:01.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Wordle\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\School\\ASP\\Wordle\\Wordle\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Wordle\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T07:17:35.378Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+﻿@{
+    ViewData["Title"] = "Wordle Spel";
+}
+
+<div class="container mt-5">
+    <h1 class="text-center display-4 fw-bold mb-4">Wordle</h1>
+    
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show mx-auto" style="max-width: 500px;" role="alert">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <!-- Wordle Grid: 5 kolommen x 6 rijen -->
+    <div class="wordle-grid mx-auto mb-4">
+        @{
+            var guesses = ViewBag.Guesses as List<string> ?? new List<string>();
+            var currentWord = ViewBag.CurrentWord as string ?? "";
+        }
+        
+        @for (int row = 0; row < 6; row++)
+        {
+            <div class="wordle-row d-flex justify-content-center mb-1">
+                @for (int col = 0; col < 5; col++)
+                {
+                    @if (row < guesses.Count)
+                    {
+                        var guess = guesses[row];
+                        var letter = guess[col].ToString();
+                        var cssClass = "wordle-cell border border-2 d-flex align-items-center justify-content-center fs-1 fw-bold text-uppercase me-1 ";
+                        
+                        // Check of de letter op de juiste positie staat (groen)
+                        if (currentWord[col] == guess[col])
+                        {
+                            cssClass += "correct";
+                        }
+                        // Check of de letter in het woord zit maar op verkeerde positie (geel)
+                        else if (currentWord.Contains(guess[col]))
+                        {
+                            cssClass += "present";
+                        }
+                        // Letter zit niet in het woord (grijs)
+                        else
+                        {
+                            cssClass += "absent";
+                        }
+                        
+                        <div class="@cssClass">@letter</div>
+                    }
+                    else
+                    {
+                        <div class="wordle-cell border border-2 border-secondary d-flex align-items-center justify-content-center fs-1 fw-bold text-uppercase bg-white me-1"></div>
+                    }
+                }
+            </div>
+        }
+    </div>
+
+    <!-- Invoerveld en Submit Button -->
+    @{
+        var gameOver = guesses.Count >= 6 || (guesses.Count > 0 && guesses.Last() == currentWord);
+    }
+    
+    @if (!gameOver)
+    {
+        <form asp-action="GuessWord" method="post" class="text-center">
+            <div class="mb-3">
+                <input type="text" 
+                       id="guessInput" 
+                       name="guess" 
+                       class="form-control form-control-lg text-center mx-auto"
+                       style="max-width: 400px; font-size: 1.5rem;"
+                       maxlength="5" 
+                       placeholder="Voer een woord van 5 letters in"
+                       pattern="[a-zA-Z]{5}"
+                       required
+                       autocomplete="off" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Raad Woord</button>
+        </form>
+    }
+    else
+    {
+        <div class="text-center mb-3">
+            <p class="lead">Het spel is afgelopen! Klik op "Nieuw Spel" om opnieuw te beginnen.</p>
+        </div>
+    }
+
+    <div class="text-center mt-4">
+        <a asp-action="NewGame" class="btn btn-secondary btn-lg">Nieuw Spel</a>
+    </div>
+</div>
+
+<style>
+    .wordle-grid {
+        max-width: 350px;
+    }
+    
+    .wordle-cell {
+        width: 62px;
+        height: 62px;
+    }
+    
+    .wordle-cell.filled {
+        border-color: #878a8c !important;
+    }
+    
+    .wordle-cell.correct {
+        background-color: #6aaa64 !important;
+        border-color: #6aaa64 !important;
+        color: white;
+    }
+    
+    .wordle-cell.present {
+        background-color: #c9b458 !important;
+        border-color: #c9b458 !important;
+        color: white;
+    }
+    
+    .wordle-cell.absent {
+        background-color: #787c7e !important;
+        border-color: #787c7e !important;
+        color: white;
+    }
+</style>
+
+
+@section Scripts {
+    <script>
+        document.getElementById('guessInput').addEventListener('input', function() {
+            this.value = this.value.replace(/[^a-zA-Z]/g, '');
+            
+            if (this.value.length > 5) {
+                this.value = this.value.slice(0, 5);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('guessInput').focus();
+        });
+
+        document.getElementById('guessInput').addEventListener('keypress', function(e) {
+            if (e.key === ' ') {
+                e.preventDefault();
+            }
+        });
+    </script>
+}
+
